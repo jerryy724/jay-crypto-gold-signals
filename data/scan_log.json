@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-11-10T20:00:13.528511+00:00",
-    "status": "BLOCKED",
-    "reason": "WAIT: SELL trade gold-1794326419 is still open. A new signal comes after it closes."
-  },
-  {
     "time": "2026-11-10T21:00:16.390846+00:00",
     "status": "BLOCKED",
     "reason": "WAIT: SELL trade gold-1794326419 is still open. A new signal comes after it closes."
@@ -1498,5 +1493,10 @@
     "time": "2026-11-30T05:00:22.839205+00:00",
     "status": "WAIT",
     "reason": "WAIT: 4H bounce inside a downtrend (price 3662 is above the 4H EMA50 at 3638), but 1H momentum does not confirm yet (1H RSI 58, MACD rising, buyers ahead)."
+  },
+  {
+    "time": "2026-11-30T06:00:13.925247+00:00",
+    "status": "WAIT",
+    "reason": "WAIT: 4H bounce inside a downtrend (price 3662 is above the 4H EMA50 at 3638), but 1H momentum does not confirm yet (1H RSI 48, MACD falling, buyers ahead)."
   }
 ]
