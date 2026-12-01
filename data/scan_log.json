@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-11-12T06:00:16.588957+00:00",
-    "status": "WAIT",
-    "reason": "WAIT: 4H downtrend, but 1H momentum does not confirm yet (1H RSI 34, MACD rising, sellers ahead)."
-  },
-  {
     "time": "2026-11-12T07:00:11.308465+00:00",
     "status": "WAIT",
     "reason": "WAIT: SELL setup rejected, gold is oversold."
@@ -1496,6 +1491,11 @@
   },
   {
     "time": "2026-12-01T16:00:26.352101+00:00",
+    "status": "SIGNAL",
+    "reason": "SELL setup qualified. 4H downtrend."
+  },
+  {
+    "time": "2026-12-01T17:00:13.378875+00:00",
     "status": "SIGNAL",
     "reason": "SELL setup qualified. 4H downtrend."
   }
