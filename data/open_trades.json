@@ -6,7 +6,7 @@
     "label": "GOLD (XAU/USD) \u00b7 #1430 SELL",
     "direction": "SELL",
     "entry": 3645.06721,
-    "sl": 3669.4381029434953,
+    "sl": 3645.06721,
     "initial_sl": 3669.4381029434953,
     "tps": [
       3620.696317056505,
@@ -19,7 +19,7 @@
       0.3
     ],
     "tp_hit": [
-      false,
+      true,
       false,
       false
     ],
@@ -46,7 +46,8 @@
       "trend_state": "4H bounce inside a downtrend (price 3645 is above the 4H EMA50 at 3640)",
       "data_age_hours": 0.004
     },
-    "tracking_version": 3
+    "tracking_version": 3,
+    "breakeven_moved": true
   },
   {
     "id": "gold-1796058013",
@@ -95,7 +96,8 @@
       "trend_state": "4H bounce inside a downtrend (price 3642 is above the 4H EMA50 at 3639)",
       "data_age_hours": 0.004
     },
-    "tracking_version": 3
+    "tracking_version": 3,
+    "breakeven_moved": false
   },
   {
     "id": "gold-1796061613",
@@ -144,7 +146,8 @@
       "trend_state": "4H bounce inside a downtrend (price 3642 is above the 4H EMA50 at 3639)",
       "data_age_hours": 0.004
     },
-    "tracking_version": 3
+    "tracking_version": 3,
+    "breakeven_moved": false
   },
   {
     "id": "gold-1796065214",
@@ -193,7 +196,8 @@
       "trend_state": "4H bounce inside a downtrend (price 3642 is above the 4H EMA50 at 3639)",
       "data_age_hours": 0.004
     },
-    "tracking_version": 3
+    "tracking_version": 3,
+    "breakeven_moved": false
   },
   {
     "id": "gold-1796068823",
@@ -242,7 +246,8 @@
       "trend_state": "4H downtrend",
       "data_age_hours": 0.006
     },
-    "tracking_version": 3
+    "tracking_version": 3,
+    "breakeven_moved": false
   },
   {
     "id": "gold-1796072416",
@@ -291,6 +296,7 @@
       "trend_state": "4H downtrend",
       "data_age_hours": 0.004
     },
-    "tracking_version": 3
+    "tracking_version": 3,
+    "breakeven_moved": false
   }
 ]
