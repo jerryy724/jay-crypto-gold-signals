@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-11-12T18:00:18.172299+00:00",
-    "status": "WAIT",
-    "reason": "WAIT: SELL setup rejected, gold is oversold."
-  },
-  {
     "time": "2026-11-12T19:00:12.794556+00:00",
     "status": "WAIT",
     "reason": "WAIT: SELL setup rejected, gold is oversold."
@@ -1496,6 +1491,11 @@
   },
   {
     "time": "2026-12-02T04:00:14.182957+00:00",
+    "status": "LIMIT",
+    "reason": "WAIT: 8 gold trades are open, which is the limit (8). New signals resume as trades close."
+  },
+  {
+    "time": "2026-12-02T05:00:21.893944+00:00",
     "status": "LIMIT",
     "reason": "WAIT: 8 gold trades are open, which is the limit (8). New signals resume as trades close."
   }
