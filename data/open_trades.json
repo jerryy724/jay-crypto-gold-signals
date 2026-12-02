@@ -46,7 +46,8 @@
       "trend_state": "4H downtrend",
       "data_age_hours": 0.007
     },
-    "tracking_version": 3
+    "tracking_version": 3,
+    "breakeven_moved": false
   },
   {
     "id": "gold-1796144413",
@@ -95,7 +96,8 @@
       "trend_state": "4H downtrend",
       "data_age_hours": 0.004
     },
-    "tracking_version": 3
+    "tracking_version": 3,
+    "breakeven_moved": false
   },
   {
     "id": "gold-1796148015",
@@ -144,7 +146,8 @@
       "trend_state": "4H downtrend",
       "data_age_hours": 0.004
     },
-    "tracking_version": 3
+    "tracking_version": 3,
+    "breakeven_moved": false
   },
   {
     "id": "gold-1796151615",
@@ -193,7 +196,8 @@
       "trend_state": "4H downtrend",
       "data_age_hours": 0.004
     },
-    "tracking_version": 3
+    "tracking_version": 3,
+    "breakeven_moved": false
   },
   {
     "id": "gold-1796155216",
@@ -202,7 +206,7 @@
     "label": "GOLD (XAU/USD) \u00b7 #1442 SELL",
     "direction": "SELL",
     "entry": 3617.52101,
-    "sl": 3646.040262686543,
+    "sl": 3617.52101,
     "initial_sl": 3646.040262686543,
     "tps": [
       3589.001757313457,
@@ -215,7 +219,7 @@
       0.3
     ],
     "tp_hit": [
-      false,
+      true,
       false,
       false
     ],
@@ -242,7 +246,8 @@
       "trend_state": "4H downtrend",
       "data_age_hours": 0.005
     },
-    "tracking_version": 3
+    "tracking_version": 3,
+    "breakeven_moved": true
   },
   {
     "id": "gold-1796158817",
@@ -251,7 +256,7 @@
     "label": "GOLD (XAU/USD) \u00b7 #1443 SELL",
     "direction": "SELL",
     "entry": 3613.03278,
-    "sl": 3640.6781186693447,
+    "sl": 3613.03278,
     "initial_sl": 3640.6781186693447,
     "tps": [
       3585.3874413306553,
@@ -264,7 +269,7 @@
       0.3
     ],
     "tp_hit": [
-      false,
+      true,
       false,
       false
     ],
@@ -291,7 +296,8 @@
       "trend_state": "4H downtrend",
       "data_age_hours": 0.005
     },
-    "tracking_version": 3
+    "tracking_version": 3,
+    "breakeven_moved": true
   },
   {
     "id": "gold-1796166017",
@@ -340,7 +346,8 @@
       "trend_state": "4H downtrend",
       "data_age_hours": 0.005
     },
-    "tracking_version": 3
+    "tracking_version": 3,
+    "breakeven_moved": false
   },
   {
     "id": "gold-1796169616",
@@ -389,6 +396,7 @@
       "trend_state": "4H downtrend",
       "data_age_hours": 0.005
     },
-    "tracking_version": 3
+    "tracking_version": 3,
+    "breakeven_moved": false
   }
 ]
