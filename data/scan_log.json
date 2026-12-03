@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-11-16T06:00:21.903505+00:00",
-    "status": "WAIT",
-    "reason": "WAIT: SELL setup rejected, gold is oversold."
-  },
-  {
     "time": "2026-11-16T07:00:17.397651+00:00",
     "status": "SIGNAL",
     "reason": "SELL setup qualified. 4H downtrend."
@@ -1498,5 +1493,10 @@
     "time": "2026-12-03T16:00:19.488259+00:00",
     "status": "WAIT",
     "reason": "WAIT: 4H bounce inside a downtrend (price 3752 is above the 4H EMA50 at 3646), but 1H momentum does not confirm yet (1H RSI 70, MACD rising, buyers ahead)."
+  },
+  {
+    "time": "2026-12-03T17:00:21.708596+00:00",
+    "status": "WAIT",
+    "reason": "WAIT: 4H bounce inside a downtrend (price 3751 is above the 4H EMA50 at 3646), but 1H momentum does not confirm yet (1H RSI 66, MACD rising, buyers ahead)."
   }
 ]
