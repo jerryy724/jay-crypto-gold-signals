@@ -40328,5 +40328,62 @@
     "result_pips": -1217.0990000000074,
     "result_r": -1.0045911481324659,
     "result_method": "estimated_scale_out_40_30_30"
+  },
+  {
+    "id": "gold-1796623215",
+    "signal_no": 1458,
+    "symbol": "XAU/USD",
+    "label": "GOLD (XAU/USD) \u00b7 #1458 SELL",
+    "direction": "SELL",
+    "entry": 3755.58457,
+    "sl": 3770.4405967894295,
+    "initial_sl": 3770.4405967894295,
+    "tps": [
+      3740.7285432105705,
+      3725.8725164211405,
+      3711.016489631711
+    ],
+    "weights": [
+      0.4,
+      0.3,
+      0.3
+    ],
+    "tp_hit": [
+      false,
+      false,
+      false
+    ],
+    "opened_at": "2026-12-07T06:00:15.243602+00:00",
+    "entry_candle": "2026-12-07T05:00:00+00:00",
+    "max_hold_hours": 72,
+    "strategy_version": "v2.1",
+    "analysis": {
+      "signal_timeframe": "1H",
+      "trend_timeframe": "4H",
+      "last_closed_1h": "2026-12-07T05:00:00+00:00",
+      "price": 3755.58457,
+      "ema50_4h": 3717.0766,
+      "ema200_4h": 3798.63821,
+      "rsi14_1h": 32.04,
+      "atr14_1h": 9.90402,
+      "adx14_1h": 38.927,
+      "plus_di_1h": 21.336,
+      "minus_di_1h": 30.011,
+      "macd_hist_1h": -4.389087,
+      "market_regime": "TRENDING",
+      "fib_confluence": null,
+      "fvg_confluence": null,
+      "trend_state": "4H bounce inside a downtrend (price 3766 is above the 4H EMA50 at 3717)",
+      "data_age_hours": 0.004
+    },
+    "tracking_version": 3,
+    "breakeven_moved": false,
+    "outcome": "loss",
+    "exit_price": 3771.59237,
+    "closed_at": "2026-12-07T06:20:11.471685+00:00",
+    "realized_pips": -1600.779999999986,
+    "result_pips": -1600.779999999986,
+    "result_r": -1.07752902084088,
+    "result_method": "estimated_scale_out_40_30_30"
   }
 ]
