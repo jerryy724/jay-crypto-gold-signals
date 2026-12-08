@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-11-18T20:00:16.210913+00:00",
-    "status": "SIGNAL",
-    "reason": "SELL setup qualified. 4H downtrend."
-  },
-  {
     "time": "2026-11-18T21:00:19.500821+00:00",
     "status": "SIGNAL",
     "reason": "SELL setup qualified. 4H downtrend."
@@ -1498,5 +1493,10 @@
     "time": "2026-12-08T07:00:14.492864+00:00",
     "status": "WAIT",
     "reason": "WAIT: 4H bounce inside a downtrend (price 3786 is above the 4H EMA50 at 3728), but 1H momentum does not confirm yet (1H RSI 55, MACD rising, buyers ahead)."
+  },
+  {
+    "time": "2026-12-08T08:00:22.501934+00:00",
+    "status": "WAIT",
+    "reason": "WAIT: 4H bounce inside a downtrend (price 3778 is above the 4H EMA50 at 3730), but 1H momentum does not confirm yet (1H RSI 51, MACD rising, buyers ahead)."
   }
 ]
