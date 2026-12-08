@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-11-18T21:00:19.500821+00:00",
-    "status": "SIGNAL",
-    "reason": "SELL setup qualified. 4H downtrend."
-  },
-  {
     "time": "2026-11-18T23:00:13.206273+00:00",
     "status": "LIMIT",
     "reason": "WAIT: 8 gold trades are open, which is the limit (8). New signals resume as trades close."
@@ -1498,5 +1493,10 @@
     "time": "2026-12-08T08:00:22.501934+00:00",
     "status": "WAIT",
     "reason": "WAIT: 4H bounce inside a downtrend (price 3778 is above the 4H EMA50 at 3730), but 1H momentum does not confirm yet (1H RSI 51, MACD rising, buyers ahead)."
+  },
+  {
+    "time": "2026-12-08T09:00:17.043760+00:00",
+    "status": "WAIT",
+    "reason": "WAIT: 4H bounce inside a downtrend (price 3778 is above the 4H EMA50 at 3730), but 1H momentum does not confirm yet (1H RSI 49, MACD rising, buyers ahead)."
   }
 ]
