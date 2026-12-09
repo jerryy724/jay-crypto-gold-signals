@@ -150,56 +150,6 @@
     "breakeven_moved": false
   },
   {
-    "id": "gold-1796774413",
-    "signal_no": 1466,
-    "symbol": "XAU/USD",
-    "label": "GOLD (XAU/USD) \u00b7 #1466 SELL",
-    "direction": "SELL",
-    "entry": 3751.49697,
-    "sl": 3771.4169120052434,
-    "initial_sl": 3771.4169120052434,
-    "tps": [
-      3731.577027994757,
-      3711.6570859895137,
-      3691.7371439842705
-    ],
-    "weights": [
-      0.4,
-      0.3,
-      0.3
-    ],
-    "tp_hit": [
-      false,
-      false,
-      false
-    ],
-    "opened_at": "2026-12-09T00:00:13.352339+00:00",
-    "entry_candle": "2026-12-08T23:00:00+00:00",
-    "max_hold_hours": 72,
-    "strategy_version": "v2.1",
-    "analysis": {
-      "signal_timeframe": "1H",
-      "trend_timeframe": "4H",
-      "last_closed_1h": "2026-12-08T23:00:00+00:00",
-      "price": 3751.49697,
-      "ema50_4h": 3736.05778,
-      "ema200_4h": 3794.61432,
-      "rsi14_1h": 37.2,
-      "atr14_1h": 13.27996,
-      "adx14_1h": 13.383,
-      "plus_di_1h": 13.654,
-      "minus_di_1h": 21.89,
-      "macd_hist_1h": -2.539908,
-      "market_regime": "WEAK_TREND",
-      "fib_confluence": null,
-      "fvg_confluence": null,
-      "trend_state": "4H bounce inside a downtrend (price 3751 is above the 4H EMA50 at 3736)",
-      "data_age_hours": 0.004
-    },
-    "tracking_version": 3,
-    "breakeven_moved": false
-  },
-  {
     "id": "gold-1796785217",
     "signal_no": 1467,
     "symbol": "XAU/USD",
