@@ -6,7 +6,7 @@
     "label": "GOLD (XAU/USD) \u00b7 #1470 SELL",
     "direction": "SELL",
     "entry": 3780.40152,
-    "sl": 3820.7427556488137,
+    "sl": 3780.40152,
     "initial_sl": 3820.7427556488137,
     "tps": [
       3740.060284351186,
@@ -19,7 +19,7 @@
       0.3
     ],
     "tp_hit": [
-      false,
+      true,
       false,
       false
     ],
@@ -47,7 +47,7 @@
       "data_age_hours": 0.005
     },
     "tracking_version": 3,
-    "breakeven_moved": false
+    "breakeven_moved": true
   },
   {
     "id": "gold-1796882421",
@@ -56,7 +56,7 @@
     "label": "GOLD (XAU/USD) \u00b7 #1471 SELL",
     "direction": "SELL",
     "entry": 3781.90814,
-    "sl": 3822.1840705710238,
+    "sl": 3781.90814,
     "initial_sl": 3822.1840705710238,
     "tps": [
       3741.6322094289762,
@@ -69,7 +69,7 @@
       0.3
     ],
     "tp_hit": [
-      false,
+      true,
       false,
       false
     ],
@@ -97,7 +97,7 @@
       "data_age_hours": 0.006
     },
     "tracking_version": 3,
-    "breakeven_moved": false
+    "breakeven_moved": true
   },
   {
     "id": "gold-1796886016",
@@ -106,7 +106,7 @@
     "label": "GOLD (XAU/USD) \u00b7 #1472 SELL",
     "direction": "SELL",
     "entry": 3780.05009,
-    "sl": 3818.973692116622,
+    "sl": 3780.05009,
     "initial_sl": 3818.973692116622,
     "tps": [
       3741.1264878833786,
@@ -119,7 +119,7 @@
       0.3
     ],
     "tp_hit": [
-      false,
+      true,
       false,
       false
     ],
@@ -147,7 +147,7 @@
       "data_age_hours": 0.005
     },
     "tracking_version": 3,
-    "breakeven_moved": false
+    "breakeven_moved": true
   },
   {
     "id": "gold-1796889614",
@@ -256,7 +256,7 @@
     "label": "GOLD (XAU/USD) \u00b7 #1476 SELL",
     "direction": "SELL",
     "entry": 3778.00332,
-    "sl": 3814.2530020388767,
+    "sl": 3778.00332,
     "initial_sl": 3814.2530020388767,
     "tps": [
       3741.753637961123,
@@ -269,7 +269,7 @@
       0.3
     ],
     "tp_hit": [
-      false,
+      true,
       false,
       false
     ],
@@ -297,6 +297,6 @@
       "data_age_hours": 0.005
     },
     "tracking_version": 3,
-    "breakeven_moved": false
+    "breakeven_moved": true
   }
 ]
