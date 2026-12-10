@@ -220,7 +220,7 @@
     ],
     "tp_hit": [
       true,
-      false,
+      true,
       false
     ],
     "opened_at": "2026-12-10T09:00:17.144721+00:00",
@@ -306,7 +306,7 @@
     "label": "GOLD (XAU/USD) \u00b7 #1477 SELL",
     "direction": "SELL",
     "entry": 3738.17495,
-    "sl": 3778.59189852957,
+    "sl": 3738.17495,
     "initial_sl": 3778.59189852957,
     "tps": [
       3697.7580014704304,
@@ -319,7 +319,7 @@
       0.3
     ],
     "tp_hit": [
-      false,
+      true,
       false,
       false
     ],
@@ -347,7 +347,7 @@
       "data_age_hours": 0.004
     },
     "tracking_version": 3,
-    "breakeven_moved": false
+    "breakeven_moved": true
   },
   {
     "id": "gold-1796925620",
