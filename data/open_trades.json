@@ -20,7 +20,7 @@
     ],
     "tp_hit": [
       true,
-      false,
+      true,
       false
     ],
     "opened_at": "2026-12-10T04:00:17.008338+00:00",
@@ -70,7 +70,7 @@
     ],
     "tp_hit": [
       true,
-      false,
+      true,
       false
     ],
     "opened_at": "2026-12-10T06:00:21.033456+00:00",
