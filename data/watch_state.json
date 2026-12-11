@@ -1,7 +1,7 @@
 {
-  "was_open": true,
-  "last_daily_date": "2026-12-10",
-  "last_daily_ts": "2026-12-10T22:00:16.798945+00:00",
-  "last_weekly_ts": "2026-12-04T22:00:26.028423+00:00",
+  "was_open": false,
+  "last_daily_date": "2026-12-11",
+  "last_daily_ts": "2026-12-11T22:00:21.061113+00:00",
+  "last_weekly_ts": "2026-12-11T22:00:21.878164+00:00",
   "last_monthly_ts": "2026-10-30T21:00:14.740731+00:00"
 }
