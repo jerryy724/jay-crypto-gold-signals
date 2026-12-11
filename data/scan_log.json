@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-11-23T20:00:11.724919+00:00",
-    "status": "WAIT",
-    "reason": "WAIT: 4H downtrend, but 1H momentum does not confirm yet (1H RSI 63, MACD falling, buyers ahead)."
-  },
-  {
     "time": "2026-11-23T21:00:14.798640+00:00",
     "status": "WAIT",
     "reason": "WAIT: 4H downtrend, but 1H momentum does not confirm yet (1H RSI 59, MACD falling, buyers ahead)."
@@ -1498,5 +1493,10 @@
     "time": "2026-12-11T09:00:18.141353+00:00",
     "status": "WAIT",
     "reason": "WAIT: 4H downtrend, but 1H momentum does not confirm yet (1H RSI 51, MACD rising, buyers ahead)."
+  },
+  {
+    "time": "2026-12-11T10:00:15.752086+00:00",
+    "status": "WAIT",
+    "reason": "WAIT: 4H downtrend, but 1H momentum does not confirm yet (1H RSI 56, MACD rising, buyers ahead)."
   }
 ]
