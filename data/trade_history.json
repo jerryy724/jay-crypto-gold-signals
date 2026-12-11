@@ -41240,5 +41240,119 @@
     "result_pips": 6887.439587386616,
     "result_r": 1.9,
     "result_method": "estimated_scale_out_40_30_30"
+  },
+  {
+    "id": "gold-1796882421",
+    "signal_no": 1471,
+    "symbol": "XAU/USD",
+    "label": "GOLD (XAU/USD) \u00b7 #1471 SELL",
+    "direction": "SELL",
+    "entry": 3781.90814,
+    "sl": 3781.90814,
+    "initial_sl": 3822.1840705710238,
+    "tps": [
+      3741.6322094289762,
+      3701.3562788579525,
+      3661.0803482869283
+    ],
+    "weights": [
+      0.4,
+      0.3,
+      0.3
+    ],
+    "tp_hit": [
+      true,
+      true,
+      true
+    ],
+    "opened_at": "2026-12-10T06:00:21.033456+00:00",
+    "entry_candle": "2026-12-10T05:00:00+00:00",
+    "max_hold_hours": 72,
+    "strategy_version": "v2.1",
+    "analysis": {
+      "signal_timeframe": "1H",
+      "trend_timeframe": "4H",
+      "last_closed_1h": "2026-12-10T05:00:00+00:00",
+      "price": 3781.90814,
+      "ema50_4h": 3749.00374,
+      "ema200_4h": 3790.00784,
+      "rsi14_1h": 47.628,
+      "atr14_1h": 26.85062,
+      "adx14_1h": 17.342,
+      "plus_di_1h": 18.485,
+      "minus_di_1h": 26.05,
+      "macd_hist_1h": -3.634456,
+      "market_regime": "WEAK_TREND",
+      "fib_confluence": "50.0%",
+      "fvg_confluence": null,
+      "trend_state": "4H bounce inside a downtrend (price 3781 is above the 4H EMA50 at 3749)",
+      "data_age_hours": 0.006
+    },
+    "tracking_version": 3,
+    "breakeven_moved": true,
+    "outcome": "win",
+    "exit_price": 3660.18813,
+    "closed_at": "2026-12-11T00:20:11.570505+00:00",
+    "realized_pips": 7652.426808494529,
+    "result_pips": 7652.426808494529,
+    "result_r": 1.9000000000000035,
+    "result_method": "estimated_scale_out_40_30_30"
+  },
+  {
+    "id": "gold-1796886016",
+    "signal_no": 1472,
+    "symbol": "XAU/USD",
+    "label": "GOLD (XAU/USD) \u00b7 #1472 SELL",
+    "direction": "SELL",
+    "entry": 3780.05009,
+    "sl": 3780.05009,
+    "initial_sl": 3818.973692116622,
+    "tps": [
+      3741.1264878833786,
+      3702.2028857667565,
+      3663.279283650135
+    ],
+    "weights": [
+      0.4,
+      0.3,
+      0.3
+    ],
+    "tp_hit": [
+      true,
+      true,
+      true
+    ],
+    "opened_at": "2026-12-10T07:00:16.685489+00:00",
+    "entry_candle": "2026-12-10T06:00:00+00:00",
+    "max_hold_hours": 72,
+    "strategy_version": "v2.1",
+    "analysis": {
+      "signal_timeframe": "1H",
+      "trend_timeframe": "4H",
+      "last_closed_1h": "2026-12-10T06:00:00+00:00",
+      "price": 3780.05009,
+      "ema50_4h": 3749.00374,
+      "ema200_4h": 3790.00784,
+      "rsi14_1h": 47.146,
+      "atr14_1h": 25.94907,
+      "adx14_1h": 17.586,
+      "plus_di_1h": 17.761,
+      "minus_di_1h": 27.064,
+      "macd_hist_1h": -4.039783,
+      "market_regime": "WEAK_TREND",
+      "fib_confluence": "50.0%",
+      "fvg_confluence": null,
+      "trend_state": "4H bounce inside a downtrend (price 3781 is above the 4H EMA50 at 3749)",
+      "data_age_hours": 0.005
+    },
+    "tracking_version": 3,
+    "breakeven_moved": true,
+    "outcome": "win",
+    "exit_price": 3660.18813,
+    "closed_at": "2026-12-11T00:20:11.570505+00:00",
+    "realized_pips": 7395.484402158136,
+    "result_pips": 7395.484402158136,
+    "result_r": 1.900000000000007,
+    "result_method": "estimated_scale_out_40_30_30"
   }
 ]
