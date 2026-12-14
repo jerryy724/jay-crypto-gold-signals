@@ -6,7 +6,7 @@
     "label": "GOLD (XAU/USD) \u00b7 #1487 SELL",
     "direction": "SELL",
     "entry": 3709.36099,
-    "sl": 3727.0611902095634,
+    "sl": 3709.36099,
     "initial_sl": 3727.0611902095634,
     "tps": [
       3691.660789790437,
@@ -19,7 +19,7 @@
       0.3
     ],
     "tp_hit": [
-      false,
+      true,
       false,
       false
     ],
@@ -46,6 +46,7 @@
       "trend_state": "4H downtrend",
       "data_age_hours": 0.008
     },
-    "tracking_version": 3
+    "tracking_version": 3,
+    "breakeven_moved": true
   }
 ]
