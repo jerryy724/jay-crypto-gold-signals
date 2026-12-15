@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-11-25T11:00:21.940114+00:00",
-    "status": "LIMIT",
-    "reason": "WAIT: 8 gold trades are open, which is the limit (8). New signals resume as trades close."
-  },
-  {
     "time": "2026-11-25T13:00:14.307822+00:00",
     "status": "LIMIT",
     "reason": "WAIT: 8 gold trades are open, which is the limit (8). New signals resume as trades close."
@@ -1498,5 +1493,10 @@
     "time": "2026-12-14T23:00:15.135247+00:00",
     "status": "SIGNAL",
     "reason": "SELL setup qualified. 4H downtrend."
+  },
+  {
+    "time": "2026-12-15T00:00:15.242289+00:00",
+    "status": "LIMIT",
+    "reason": "WAIT: 8 gold trades are open, which is the limit (8). New signals resume as trades close."
   }
 ]
