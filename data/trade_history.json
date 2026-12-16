@@ -42893,5 +42893,62 @@
     "result_pips": 4094.1587569193416,
     "result_r": 1.8999999999999873,
     "result_method": "estimated_scale_out_40_30_30"
+  },
+  {
+    "id": "gold-1797447619",
+    "signal_no": 1504,
+    "symbol": "XAU/USD",
+    "label": "GOLD (XAU/USD) \u00b7 #1504 SELL",
+    "direction": "SELL",
+    "entry": 3632.29326,
+    "sl": 3657.571042539055,
+    "initial_sl": 3657.571042539055,
+    "tps": [
+      3607.015477460945,
+      3581.7376949218897,
+      3556.459912382835
+    ],
+    "weights": [
+      0.4,
+      0.3,
+      0.3
+    ],
+    "tp_hit": [
+      false,
+      false,
+      false
+    ],
+    "opened_at": "2026-12-16T19:00:19.061674+00:00",
+    "entry_candle": "2026-12-16T18:00:00+00:00",
+    "max_hold_hours": 72,
+    "strategy_version": "v2.1",
+    "analysis": {
+      "signal_timeframe": "1H",
+      "trend_timeframe": "4H",
+      "last_closed_1h": "2026-12-16T18:00:00+00:00",
+      "price": 3632.29326,
+      "ema50_4h": 3709.85589,
+      "ema200_4h": 3723.57273,
+      "rsi14_1h": 32.529,
+      "atr14_1h": 16.85186,
+      "adx14_1h": 41.349,
+      "plus_di_1h": 9.238,
+      "minus_di_1h": 30.524,
+      "macd_hist_1h": -4.359745,
+      "market_regime": "TRENDING",
+      "fib_confluence": null,
+      "fvg_confluence": "Bearish FVG (3630.25-3635.44)",
+      "trend_state": "4H downtrend",
+      "data_age_hours": 0.005
+    },
+    "tracking_version": 3,
+    "breakeven_moved": false,
+    "outcome": "loss",
+    "exit_price": 3658.31352,
+    "closed_at": "2026-12-16T21:00:16.362177+00:00",
+    "realized_pips": -2602.0260000000235,
+    "result_pips": -2602.0260000000235,
+    "result_r": -1.0293727291861219,
+    "result_method": "estimated_scale_out_40_30_30"
   }
 ]
