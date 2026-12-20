@@ -43349,5 +43349,62 @@
     "result_pips": -2099.936000000025,
     "result_r": -1.0159812477568657,
     "result_method": "estimated_scale_out_40_30_30"
+  },
+  {
+    "id": "gold-1797584421",
+    "signal_no": 1507,
+    "symbol": "XAU/USD",
+    "label": "GOLD (XAU/USD) \u00b7 #1507 SELL",
+    "direction": "SELL",
+    "entry": 3667.0741,
+    "sl": 3667.0741,
+    "initial_sl": 3686.4463055811316,
+    "tps": [
+      3647.701894418868,
+      3628.3296888377363,
+      3608.957483256605
+    ],
+    "weights": [
+      0.4,
+      0.3,
+      0.3
+    ],
+    "tp_hit": [
+      true,
+      false,
+      false
+    ],
+    "opened_at": "2026-12-18T09:00:21.053658+00:00",
+    "entry_candle": "2026-12-18T08:00:00+00:00",
+    "max_hold_hours": 72,
+    "strategy_version": "v2.1",
+    "analysis": {
+      "signal_timeframe": "1H",
+      "trend_timeframe": "4H",
+      "last_closed_1h": "2026-12-18T08:00:00+00:00",
+      "price": 3667.0741,
+      "ema50_4h": 3699.37296,
+      "ema200_4h": 3707.43033,
+      "rsi14_1h": 40.828,
+      "atr14_1h": 12.9148,
+      "adx14_1h": 15.588,
+      "plus_di_1h": 20.969,
+      "minus_di_1h": 21.458,
+      "macd_hist_1h": -3.95366,
+      "market_regime": "WEAK_TREND",
+      "fib_confluence": "50.0%",
+      "fvg_confluence": null,
+      "trend_state": "4H downtrend",
+      "data_age_hours": 0.006
+    },
+    "tracking_version": 3,
+    "breakeven_moved": true,
+    "outcome": "win",
+    "exit_price": 3667.30233,
+    "closed_at": "2026-12-20T23:30:15.262599+00:00",
+    "realized_pips": 761.1944232452606,
+    "result_pips": 761.1944232452606,
+    "result_r": 0.3929312127405113,
+    "result_method": "estimated_scale_out_40_30_30"
   }
 ]
