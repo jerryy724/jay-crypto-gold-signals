@@ -47,5 +47,54 @@
       "data_age_hours": 0.006
     },
     "tracking_version": 3
+  },
+  {
+    "id": "gold-1797847219",
+    "signal_no": 1518,
+    "symbol": "XAU/USD",
+    "label": "GOLD (XAU/USD) \u00b7 #1518 SELL",
+    "direction": "SELL",
+    "entry": 3651.46137,
+    "sl": 3664.041452706172,
+    "initial_sl": 3664.041452706172,
+    "tps": [
+      3638.881287293828,
+      3626.3012045876553,
+      3613.721121881483
+    ],
+    "weights": [
+      0.4,
+      0.3,
+      0.3
+    ],
+    "tp_hit": [
+      false,
+      false,
+      false
+    ],
+    "opened_at": "2026-12-21T10:00:19.307458+00:00",
+    "entry_candle": "2026-12-21T09:00:00+00:00",
+    "max_hold_hours": 72,
+    "strategy_version": "v2.1",
+    "analysis": {
+      "signal_timeframe": "1H",
+      "trend_timeframe": "4H",
+      "last_closed_1h": "2026-12-21T09:00:00+00:00",
+      "price": 3651.46137,
+      "ema50_4h": 3676.42176,
+      "ema200_4h": 3686.66969,
+      "rsi14_1h": 45.941,
+      "atr14_1h": 8.38672,
+      "adx14_1h": 21.736,
+      "plus_di_1h": 22.452,
+      "minus_di_1h": 23.929,
+      "macd_hist_1h": -1.753703,
+      "market_regime": "TRENDING",
+      "fib_confluence": null,
+      "fvg_confluence": "Bearish FVG (3651.22-3652.36)",
+      "trend_state": "4H downtrend",
+      "data_age_hours": 0.005
+    },
+    "tracking_version": 3
   }
 ]
