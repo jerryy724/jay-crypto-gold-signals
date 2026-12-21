@@ -70,7 +70,7 @@
     ],
     "tp_hit": [
       true,
-      false,
+      true,
       false
     ],
     "opened_at": "2026-12-21T10:00:19.307458+00:00",
@@ -296,6 +296,7 @@
       "trend_state": "4H downtrend",
       "data_age_hours": 0.006
     },
-    "tracking_version": 3
+    "tracking_version": 3,
+    "breakeven_moved": false
   }
 ]
