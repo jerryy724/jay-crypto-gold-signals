@@ -46,7 +46,8 @@
       "trend_state": "4H downtrend",
       "data_age_hours": 0.006
     },
-    "tracking_version": 3
+    "tracking_version": 3,
+    "breakeven_moved": false
   },
   {
     "id": "gold-1797847219",
@@ -55,7 +56,7 @@
     "label": "GOLD (XAU/USD) \u00b7 #1518 SELL",
     "direction": "SELL",
     "entry": 3651.46137,
-    "sl": 3664.041452706172,
+    "sl": 3651.46137,
     "initial_sl": 3664.041452706172,
     "tps": [
       3638.881287293828,
@@ -68,7 +69,7 @@
       0.3
     ],
     "tp_hit": [
-      false,
+      true,
       false,
       false
     ],
@@ -95,7 +96,8 @@
       "trend_state": "4H downtrend",
       "data_age_hours": 0.005
     },
-    "tracking_version": 3
+    "tracking_version": 3,
+    "breakeven_moved": true
   },
   {
     "id": "gold-1797850818",
@@ -144,7 +146,8 @@
       "trend_state": "4H downtrend",
       "data_age_hours": 0.005
     },
-    "tracking_version": 3
+    "tracking_version": 3,
+    "breakeven_moved": false
   },
   {
     "id": "gold-1797854423",
@@ -193,6 +196,7 @@
       "trend_state": "4H downtrend",
       "data_age_hours": 0.006
     },
-    "tracking_version": 3
+    "tracking_version": 3,
+    "breakeven_moved": false
   }
 ]
