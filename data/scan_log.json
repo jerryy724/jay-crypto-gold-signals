@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-02T13:00:19.844487+00:00",
-    "status": "WAIT",
-    "reason": "WAIT: 4H bounce inside a downtrend (price 3634 is above the 4H EMA50 at 3633), but 1H momentum does not confirm yet (1H RSI 61, MACD rising, buyers ahead)."
-  },
-  {
     "time": "2026-12-02T14:00:15.361565+00:00",
     "status": "WAIT",
     "reason": "WAIT: 4H bounce inside a downtrend (price 3634 is above the 4H EMA50 at 3633), but 1H momentum does not confirm yet (1H RSI 68, MACD rising, buyers ahead)."
@@ -1496,6 +1491,11 @@
   },
   {
     "time": "2026-12-22T00:00:25.246901+00:00",
+    "status": "LIMIT",
+    "reason": "WAIT: 8 gold trades are open, which is the limit (8). New signals resume as trades close."
+  },
+  {
+    "time": "2026-12-22T01:00:21.567349+00:00",
     "status": "LIMIT",
     "reason": "WAIT: 8 gold trades are open, which is the limit (8). New signals resume as trades close."
   }
