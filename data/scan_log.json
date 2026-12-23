@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-04T08:00:14.824166+00:00",
-    "status": "SIGNAL",
-    "reason": "SELL setup qualified. 4H downtrend."
-  },
-  {
     "time": "2026-12-04T09:00:14.896149+00:00",
     "status": "SIGNAL",
     "reason": "SELL setup qualified. 4H downtrend."
@@ -1496,6 +1491,11 @@
   },
   {
     "time": "2026-12-23T16:00:20.445780+00:00",
+    "status": "SIGNAL",
+    "reason": "SELL setup qualified. 4H downtrend."
+  },
+  {
+    "time": "2026-12-23T17:00:19.499757+00:00",
     "status": "SIGNAL",
     "reason": "SELL setup qualified. 4H downtrend."
   }
