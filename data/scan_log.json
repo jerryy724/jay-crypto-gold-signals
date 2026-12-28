@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-08T23:00:13.273745+00:00",
-    "status": "SIGNAL",
-    "reason": "SELL setup qualified. 4H bounce inside a downtrend (price 3763 is above the 4H EMA50 at 3735)."
-  },
-  {
     "time": "2026-12-09T00:00:13.352339+00:00",
     "status": "SIGNAL",
     "reason": "SELL setup qualified. 4H bounce inside a downtrend (price 3751 is above the 4H EMA50 at 3736)."
@@ -1496,6 +1491,11 @@
   },
   {
     "time": "2026-12-28T06:00:29.245096+00:00",
+    "status": "SIGNAL",
+    "reason": "SELL setup qualified. 4H downtrend."
+  },
+  {
+    "time": "2026-12-28T07:00:18.826891+00:00",
     "status": "SIGNAL",
     "reason": "SELL setup qualified. 4H downtrend."
   }
