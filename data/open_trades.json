@@ -20,7 +20,7 @@
     ],
     "tp_hit": [
       true,
-      false,
+      true,
       false
     ],
     "opened_at": "2026-12-28T05:00:24.438185+00:00",
@@ -56,7 +56,7 @@
     "label": "GOLD (XAU/USD) \u00b7 #1538 SELL",
     "direction": "SELL",
     "entry": 3605.27669,
-    "sl": 3621.217363958197,
+    "sl": 3605.27669,
     "initial_sl": 3621.217363958197,
     "tps": [
       3589.3360160418033,
@@ -69,7 +69,7 @@
       0.3
     ],
     "tp_hit": [
-      false,
+      true,
       false,
       false
     ],
@@ -97,7 +97,7 @@
       "data_age_hours": 0.008
     },
     "tracking_version": 3,
-    "breakeven_moved": false
+    "breakeven_moved": true
   },
   {
     "id": "gold-1798441218",
@@ -256,7 +256,7 @@
     "label": "GOLD (XAU/USD) \u00b7 #1542 SELL",
     "direction": "SELL",
     "entry": 3605.1258,
-    "sl": 3620.897843731615,
+    "sl": 3605.1258,
     "initial_sl": 3620.897843731615,
     "tps": [
       3589.3537562683846,
@@ -269,7 +269,7 @@
       0.3
     ],
     "tp_hit": [
-      false,
+      true,
       false,
       false
     ],
@@ -297,7 +297,7 @@
       "data_age_hours": 0.006
     },
     "tracking_version": 3,
-    "breakeven_moved": false
+    "breakeven_moved": true
   },
   {
     "id": "gold-1798455622",
