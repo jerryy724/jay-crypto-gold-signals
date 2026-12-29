@@ -96,5 +96,54 @@
       "data_age_hours": 0.006
     },
     "tracking_version": 3
+  },
+  {
+    "id": "gold-1798552821",
+    "signal_no": 1547,
+    "symbol": "XAU/USD",
+    "label": "GOLD (XAU/USD) \u00b7 #1547 SELL",
+    "direction": "SELL",
+    "entry": 3589.11463,
+    "sl": 3606.271514405628,
+    "initial_sl": 3606.271514405628,
+    "tps": [
+      3571.957745594372,
+      3554.8008611887444,
+      3537.6439767831166
+    ],
+    "weights": [
+      0.4,
+      0.3,
+      0.3
+    ],
+    "tp_hit": [
+      false,
+      false,
+      false
+    ],
+    "opened_at": "2026-12-29T14:00:21.650939+00:00",
+    "entry_candle": "2026-12-29T13:00:00+00:00",
+    "max_hold_hours": 72,
+    "strategy_version": "v2.1",
+    "analysis": {
+      "signal_timeframe": "1H",
+      "trend_timeframe": "4H",
+      "last_closed_1h": "2026-12-29T13:00:00+00:00",
+      "price": 3589.11463,
+      "ema50_4h": 3627.61001,
+      "ema200_4h": 3664.37565,
+      "rsi14_1h": 37.366,
+      "atr14_1h": 11.43792,
+      "adx14_1h": 25.264,
+      "plus_di_1h": 16.677,
+      "minus_di_1h": 20.502,
+      "macd_hist_1h": -1.582265,
+      "market_regime": "TRENDING",
+      "fib_confluence": null,
+      "fvg_confluence": null,
+      "trend_state": "4H downtrend",
+      "data_age_hours": 0.006
+    },
+    "tracking_version": 3
   }
 ]
