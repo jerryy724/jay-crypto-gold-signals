@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-10T13:00:17.785225+00:00",
-    "status": "LIMIT",
-    "reason": "WAIT: 8 gold trades are open, which is the limit (8). New signals resume as trades close."
-  },
-  {
     "time": "2026-12-10T14:00:19.505547+00:00",
     "status": "WAIT",
     "reason": "WAIT: 4H bounce inside a downtrend (price 3780 is above the 4H EMA50 at 3751), but 1H momentum does not confirm yet (1H RSI 51, MACD falling, buyers ahead)."
@@ -1496,6 +1491,11 @@
   },
   {
     "time": "2026-12-29T19:00:20.210938+00:00",
+    "status": "WAIT",
+    "reason": "WAIT: SELL setup rejected, gold is oversold."
+  },
+  {
+    "time": "2026-12-29T20:00:19.446143+00:00",
     "status": "WAIT",
     "reason": "WAIT: SELL setup rejected, gold is oversold."
   }
