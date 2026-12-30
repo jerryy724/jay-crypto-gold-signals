@@ -1,10 +1,5 @@
 [
   {
-    "time": "2026-12-10T17:00:15.698771+00:00",
-    "status": "SIGNAL",
-    "reason": "SELL setup qualified. 4H downtrend."
-  },
-  {
     "time": "2026-12-10T18:00:20.351235+00:00",
     "status": "SIGNAL",
     "reason": "SELL setup qualified. 4H downtrend."
@@ -1496,6 +1491,11 @@
   },
   {
     "time": "2026-12-29T23:00:20.955563+00:00",
+    "status": "WAIT",
+    "reason": "WAIT: SELL setup rejected, gold is oversold."
+  },
+  {
+    "time": "2026-12-30T00:00:23.570922+00:00",
     "status": "WAIT",
     "reason": "WAIT: SELL setup rejected, gold is oversold."
   }
